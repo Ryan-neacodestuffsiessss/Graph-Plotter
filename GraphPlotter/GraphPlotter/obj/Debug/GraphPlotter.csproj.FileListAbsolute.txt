@@ -1,0 +1,16 @@
+H:\CompSci\C# projects\GraphPlotter\GraphPlotter\bin\Debug\GraphPlotter.exe.config
+H:\CompSci\C# projects\GraphPlotter\GraphPlotter\bin\Debug\GraphPlotter.exe
+H:\CompSci\C# projects\GraphPlotter\GraphPlotter\bin\Debug\GraphPlotter.pdb
+H:\CompSci\C# projects\GraphPlotter\GraphPlotter\obj\Debug\GraphPlotter.csproj.AssemblyReference.cache
+H:\CompSci\C# projects\GraphPlotter\GraphPlotter\obj\Debug\GraphPlotter.csproj.CoreCompileInputs.cache
+H:\CompSci\C# projects\GraphPlotter\GraphPlotter\obj\Debug\GraphPlotter.exe
+H:\CompSci\C# projects\GraphPlotter\GraphPlotter\obj\Debug\GraphPlotter.pdb
+H:\CompSci\C# projects\GraphPlotter\GraphPlotter\obj\Debug\GraphPlotter.exe.config
+\\store\studenthomes\2024\24RT0814\CompSci\C# projects\GraphPlotter\GraphPlotter\bin\Debug\GraphPlotter.exe.config
+\\store\studenthomes\2024\24RT0814\CompSci\C# projects\GraphPlotter\GraphPlotter\bin\Debug\GraphPlotter.exe
+\\store\studenthomes\2024\24RT0814\CompSci\C# projects\GraphPlotter\GraphPlotter\bin\Debug\GraphPlotter.pdb
+\\store\studenthomes\2024\24RT0814\CompSci\C# projects\GraphPlotter\GraphPlotter\obj\Debug\GraphPlotter.csproj.AssemblyReference.cache
+\\store\studenthomes\2024\24RT0814\CompSci\C# projects\GraphPlotter\GraphPlotter\obj\Debug\GraphPlotter.exe.config
+\\store\studenthomes\2024\24RT0814\CompSci\C# projects\GraphPlotter\GraphPlotter\obj\Debug\GraphPlotter.csproj.CoreCompileInputs.cache
+\\store\studenthomes\2024\24RT0814\CompSci\C# projects\GraphPlotter\GraphPlotter\obj\Debug\GraphPlotter.exe
+\\store\studenthomes\2024\24RT0814\CompSci\C# projects\GraphPlotter\GraphPlotter\obj\Debug\GraphPlotter.pdb
